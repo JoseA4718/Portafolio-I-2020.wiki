@@ -19,8 +19,8 @@ Existen tres tipos de delete:
 * Eliminar un nodo que tiene un hijo
 * Eliminar un nodo que tiene dos hijos.
 
-**Caso 1.**Para eliminar un nodo hoja, únicamente se debe eliminar la referencia que llega a ese nodo.
+**Caso 1.** Para eliminar un nodo hoja, únicamente se debe eliminar la referencia que llega a ese nodo.
 
-**Caso 2.**Para eliminar un nodo con un hijo lo que se hace es eliminar la referencia hacia el nodo que se desea eliminar y en este caso el nodo que lo referenciaba pasará ahora a referenciar al nodo hijo del nodo eliminado
+**Caso 2.** Para eliminar un nodo con un hijo lo que se hace es eliminar la referencia hacia el nodo que se desea eliminar y en este caso el nodo que lo referenciaba pasará ahora a referenciar al nodo hijo del nodo eliminado
 
-**Caso 3.**Cuando el nodo a eliminar tiene dos hijos lo que se realiza es buscar al nodo de menor valor de los valores del lado derecho al nodo que voy a eliminar, simplemente se sustituye con el valor que se elimina y listo.
+**Caso 3.** Cuando el nodo a eliminar tiene dos hijos lo que se realiza es buscar al nodo de menor valor de los valores del lado derecho al nodo que voy a eliminar, simplemente se sustituye con el valor que se elimina y listo.
