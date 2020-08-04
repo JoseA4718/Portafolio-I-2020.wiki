@@ -16,7 +16,7 @@ En un árbol B de orden m o m-ario:
 
 La idea es que se guarde la mayor cantidad de información en el menor espacio posible. Esto significa que todas las páginas tengan al menos m/2 branches, hasta m. Menos de m/2 no se permite. El orden m depende de la capacidad del disco duro.
 
-![](https://sites.google.com/site/tutoriasarboles/_/rsrc/1319046944528/arboles-b-y-b/arbolb%2B.gif)
+![](https://estructurasite.files.wordpress.com/2016/04/c3a1rboles-b1.jpg?w=640)
 
 ### Insertion:
 Se busca la key por insertar en el árbol. Existe una ruta de búsqueda determinada por las llaves en las páginas. Si la llave no está en el árbol, la ruta de búsqueda termina en una hoja. Si la hoja no está llena, se hace la inserción. Si la hoja está llena, se hace un split.
