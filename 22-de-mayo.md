@@ -1,0 +1,1 @@
+Se hicieron ejercicios con listas y se hizo el quiz 3
