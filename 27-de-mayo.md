@@ -1,0 +1,1 @@
+El profesor no se presentó, pero dejó ejercicios sobre listas para entregar en la siguiente clase.
