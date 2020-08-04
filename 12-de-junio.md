@@ -1,3 +1,5 @@
+Antes de iniciar la clase, el profe atendió dudas acerca del primer proyecto que se entregaba el mismo día.
+
 # Árboles de Datos
 Son una estructura de almacenamiento de datos, combina ventajas tanto de los arreglos como de las litas enlazadas. Su funcionamiento permite realizar búsquedas de datos de manera mas rápida y sencilla, aparte de que se pueden agregar y eliminar elementos. Son las estructuras que más se utilizan para manejo de muchos datos, los cuales se les quiere acceder de manera eficiente y rápida. Los arboles están compuestos por nodos (elementos) y aristas, cuya función visual es mostrar a cuales sub-árboles una raíz tiene relación.
 
