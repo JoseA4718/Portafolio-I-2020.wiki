@@ -8,7 +8,11 @@ Son estructuras de datos en las que solo se puede acceder al último elemento qu
 Colas:
 Muy parecido a las pilas, pero funciona con el método de FIFO (First in first out). Al agregar un elemento se agrega en la parte posterior de la cola y al acceder a un elemento se revisa el primero en añadirse, el cual se guarda en el frente de la cola. Para acceder al último elemento agregado, hay que pasar por todos los elementos que fueron agregados anteriormente hasta llegar a él.
 
+![](https://upload.wikimedia.org/wikipedia/commons/thumb/5/52/Data_Queue.svg/1200px-Data_Queue.svg.png)
+
 Cola de Prioridad:
-Los ítems están ordenados por una llave de prioridad, puede ser numérica, alfabética o especificada por el programador. 
+Los ítemes están ordenados por una llave de prioridad, puede ser numérica, alfabética o especificada por el programador. 
+
+![](https://cdn.programiz.com/sites/tutorial2program/files/Introduction.png)
 
 Se hizo la actividad#1 en grupos pequeños por Zoom.
